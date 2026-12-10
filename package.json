@@ -1,0 +1,14 @@
+{
+  "name": "clean-edge-preview",
+  "displayName": "Clean Edge Preview",
+  "description": "Live preview of the active sprite through LIGHTWARD's palette quantizer and Clean Edge filter.",
+  "version": "0.1.1",
+  "author": { "name": "Rafael Araujo" },
+  "publisher": "rauldeavila",
+  "license": "MIT",
+  "categories": ["Scripts", "Keys"],
+  "contributes": {
+    "scripts": [{ "path": "./main.lua" }],
+    "keys": [{ "id": "clean-edge-preview-keys", "path": "./clean-edge-preview.aseprite-keys" }]
+  }
+}

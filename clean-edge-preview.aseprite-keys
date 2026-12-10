@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<keyboard version="1">
+  <commands>
+    <!-- Both brackets toggle the preview instead of moving through the palette. -->
+    <key command="ChangeColor" shortcut="[" removed="true">
+      <param name="target" value="foreground" />
+      <param name="change" value="decrement-index" />
+    </key>
+    <key command="ChangeColor" shortcut="]" removed="true">
+      <param name="target" value="foreground" />
+      <param name="change" value="increment-index" />
+    </key>
+    <key command="CleanEdgePreviewToggle" shortcut="[" />
+    <key command="CleanEdgePreviewToggle" shortcut="]" />
+  </commands>
+</keyboard>
