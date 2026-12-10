@@ -1,4 +1,4 @@
--- CPU port of LIGHTWARD's presentation filters:
+-- CPU port of Mountain Heart's presentation filters:
 --   Content/effects/PaletteQuantize.fx (nearest palette color, RGB or CIE Lab)
 --   Content/effects/CleanEdge.fx       (pixel-art upscale, SimilarThreshold 0, LineWidth 1)
 -- Clean Edge is based on torcado's shader (MIT):

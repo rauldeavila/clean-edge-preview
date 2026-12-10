@@ -1,7 +1,7 @@
 # Clean Edge Preview
 
 Extensão para Aseprite 1.3 que mostra o sprite ativo como ele aparece no
-LIGHTWARD: quantizador de paleta e depois o filtro Clean Edge, na mesma ordem
+Mountain Heart: quantizador de paleta e depois o filtro Clean Edge, na mesma ordem
 do jogo. O sprite original não é alterado.
 
 ## Instalar

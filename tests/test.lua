@@ -116,7 +116,7 @@ command.onclick()
 print("ok - live window")
 
 -- The real game settings, when the project is on this machine.
-local gameFolder = app.fs.joinPath(os.getenv("HOME"), "dev", "gamedev", "LIGHTWARD")
+local gameFolder = app.fs.joinPath(os.getenv("HOME"), "dev", "gamedev", "mountain-heart")
 if app.fs.isDirectory(gameFolder) then
   local violet = Sprite(2, 2)
   violet.cels[1].image:clear(app.pixelColor.rgba(250, 3, 2, 255))

@@ -2,7 +2,7 @@ local TITLE = "Clean Edge Preview"
 
 -- The palette and its distance mode come from the game's own settings, so the preview follows
 -- whatever the active mining profile uses.
-local GAME_FOLDER = app.fs.joinPath(os.getenv("HOME") or "", "dev", "gamedev", "LIGHTWARD")
+local GAME_FOLDER = app.fs.joinPath(os.getenv("HOME") or "", "dev", "gamedev", "mountain-heart")
 local GAME_PROFILE_ID = "mineracao"
 
 -- Even scales only: they match the game's shader pixel by pixel. 6x is the game at 1920x1080.
